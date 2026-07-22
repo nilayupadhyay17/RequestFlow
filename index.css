@@ -1,0 +1,161 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    margin: 0;
+    min-height: 100vh;
+    @apply bg-steel-100 text-steel-900 font-sans antialiased;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Atmospheric steel wash + faint diagonal hatch */
+  .bg-industrial {
+    background-color: #e8ebee;
+    background-image:
+      linear-gradient(165deg, #f4f5f7 0%, #e8ebee 48%, #dfe3e8 100%),
+      repeating-linear-gradient(
+        -45deg,
+        transparent,
+        transparent 11px,
+        rgba(15, 23, 42, 0.025) 11px,
+        rgba(15, 23, 42, 0.025) 12px
+      );
+  }
+
+  .panel {
+    @apply bg-white border border-steel-200 rounded-panel shadow-panel;
+  }
+
+  .panel-header {
+    @apply px-4 py-3 border-b border-steel-200 bg-steel-50;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2
+      bg-amber-600 text-white font-semibold text-sm tracking-wide
+      rounded-control border border-amber-700
+      hover:bg-amber-700 active:scale-[0.98] active:opacity-90
+      focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2
+      disabled:opacity-50 disabled:pointer-events-none
+      transition-[background-color,transform,opacity] duration-150;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2
+      bg-white text-steel-800 font-semibold text-sm tracking-wide
+      rounded-control border border-steel-300
+      hover:bg-steel-50 hover:border-steel-400 active:scale-[0.98] active:opacity-90
+      focus:outline-none focus:ring-2 focus:ring-steel-400 focus:ring-offset-2
+      disabled:opacity-50 disabled:pointer-events-none
+      transition-[background-color,border-color,transform,opacity] duration-150;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 px-3 py-2
+      text-steel-600 font-medium text-sm rounded-control
+      hover:bg-steel-100 hover:text-steel-900 active:scale-[0.98]
+      focus:outline-none focus:ring-2 focus:ring-steel-400 focus:ring-offset-2
+      transition-[background-color,color,transform] duration-150;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2
+      bg-white text-status-open font-semibold text-sm
+      rounded-control border border-status-openBorder
+      hover:bg-status-openBg active:scale-[0.98] active:opacity-90
+      focus:outline-none focus:ring-2 focus:ring-status-open focus:ring-offset-2
+      transition-[background-color,transform,opacity] duration-150;
+  }
+
+  .input-field {
+    @apply block w-full px-3 py-2 text-sm text-steel-900 bg-white
+      border border-steel-300 rounded-control
+      placeholder:text-steel-400
+      focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500
+      disabled:bg-steel-50 disabled:text-steel-500
+      transition-[border-color,box-shadow] duration-150;
+  }
+
+  .label-field {
+    @apply block text-xs font-semibold uppercase tracking-wider text-steel-600 mb-1.5 font-mono;
+  }
+
+  .tab-bar {
+    @apply flex gap-0 border-b border-steel-300;
+  }
+
+  .tab {
+    @apply relative px-4 py-2.5 text-sm font-semibold tracking-wide text-steel-500
+      border-b-2 border-transparent -mb-px
+      hover:text-steel-800
+      transition-[color,border-color] duration-150 ease-out;
+  }
+
+  .tab-active {
+    @apply text-steel-900 border-amber-600;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 text-[11px] font-mono font-medium
+      uppercase tracking-wider border rounded-control;
+  }
+
+  .role-stamp {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-1
+      font-mono text-[11px] font-semibold uppercase tracking-[0.12em]
+      text-steel-700 bg-steel-100 border border-steel-300 rounded-control;
+  }
+
+  .brand-mark {
+    @apply flex items-center justify-center bg-steel-900 text-amber-500
+      border border-steel-800 rounded-control;
+  }
+
+  .brand-mark-enter {
+    animation: brand-rise 280ms ease-out both;
+  }
+
+  .empty-state {
+    @apply panel border-dashed border-steel-300 bg-steel-50/80
+      px-6 py-10 text-center text-sm text-steel-500;
+  }
+
+  .motion-panel {
+    animation: panel-in 180ms ease-out both;
+  }
+}
+
+@keyframes brand-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes panel-in {
+  0% {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
