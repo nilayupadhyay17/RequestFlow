@@ -12,19 +12,19 @@ Property maintenance platform for **Residents**, **Technicians**, and **Admins**
 ## Screenshots
 
 ### Auth
-![Resident registration](docs/screenshots/01-auth.png)
+![Resident registration](docs/screenshots/01-auth.png?v=2)
 
 ### Resident — new request
-![Submit maintenance request](docs/screenshots/03-resident-new-request.png)
+![Submit maintenance request](docs/screenshots/03-resident-new-request.png?v=2)
 
 ### Technician — assignment
-![Technician assignment in progress](docs/screenshots/10-technician-assignment-in-progress.png)
+![Technician assignment in progress](docs/screenshots/10-technician-assignment-in-progress.png?v=2)
 
 ### Admin — dashboard
-![Admin dashboard](docs/screenshots/05-admin-dashboard.png)
+![Admin dashboard](docs/screenshots/05-admin-dashboard.png?v=2)
 
 ### Admin — issue assignment
-![Admin issues management](docs/screenshots/07-admin-issues-assigned.png)
+![Admin issues management](docs/screenshots/07-admin-issues-assigned.png?v=2)
 
 ## Stack
 
