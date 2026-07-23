@@ -8,6 +8,24 @@ Property maintenance platform for **Residents**, **Technicians**, and **Admins**
 - **Issue workflow** — create → assign → in progress → resolved with resolution notes
 - **In-app chat** — residents/technicians with admin; admin user picker
 - **Admin console** — filters, assignment, stats, Recharts, Gemini maintenance summaries
+
+## Screenshots
+
+### Auth
+![Resident registration](docs/screenshots/resident-auth.png)
+
+### Resident — new request
+![Submit maintenance request](docs/screenshots/resident-request-form.png)
+
+### Technician — assignment
+![Technician assignment in progress](docs/screenshots/technician-finished-issue.png)
+
+### Admin — dashboard
+![Admin dashboard](docs/screenshots/admin-dashboard.png)
+
+### Admin — issue assignment
+![Admin issues management](docs/screenshots/admin-issues-management.png)
+
 ## Stack
 
 React 18 · TypeScript · Vite · Tailwind CSS · Supabase · Google Gemini · Recharts · Lucide

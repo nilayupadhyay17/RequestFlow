@@ -81,11 +81,11 @@ export const AuthView: React.FC<AuthViewProps> = ({ onLogin }) => {
         <div className="panel overflow-hidden">
           <div className="panel-header flex items-center justify-between">
             <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-steel-600">
-              {isLogin ? 'WO-AUTH-01 · Sign in' : 'WO-AUTH-02 · Register'}
+              {isLogin ? 'Sign in' : 'Register'}
             </span>
-            <span className="chip bg-steel-100 text-steel-600 border-steel-300">
+            {/* <span className="chip bg-steel-100 text-steel-600 border-steel-300">
               Secure
-            </span>
+            </span> */}
           </div>
 
           <div className="px-6 py-6 sm:px-8">
@@ -225,7 +225,7 @@ export const AuthView: React.FC<AuthViewProps> = ({ onLogin }) => {
             </form>
 
             {/* Demo access — compact, secondary */}
-            <div className="mt-6 pt-4 border-t border-steel-200">
+            {/* <div className="mt-6 pt-4 border-t border-steel-200">
               <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-steel-400 mb-2">
                 Demo access
               </p>
@@ -248,7 +248,7 @@ export const AuthView: React.FC<AuthViewProps> = ({ onLogin }) => {
                   </button>
                 ))}
               </div>
-            </div>
+            </div> */}
 
             <div className="mt-5">
               <button

@@ -23,4 +23,6 @@ dist-ssr
 *.sln
 *.sw?
 .env
-docs/*
+docs/DEPLOY.md
+docs/RESUME_COPY.md
+docs/supabse-storage.md
